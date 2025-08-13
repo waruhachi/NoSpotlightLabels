@@ -1,3 +1,5 @@
+// Credit: NightwindDev
+
 %hook SearchUIHomeScreenAppIconView
 
 - (void)setLabelHidden:(BOOL)hidden {

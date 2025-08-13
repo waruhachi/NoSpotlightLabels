@@ -2,7 +2,7 @@ Name: NoSpotlightLabels
 Version: 1.0.0
 Description: Remove labels from Spotlight
 Maintainer: waruhachi
-Author: waruhachi
+Author: NightwindDev
 Section: Tweaks
 Architecture: iphoneos-arm
 Depends: mobilesubstrate
